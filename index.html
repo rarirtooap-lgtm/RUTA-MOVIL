@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ruta Móvil | Asistencia y gestión de recargas móviles por WhatsApp en Colombia</title>
+  <meta name="description" content="Servicio independiente de asistencia, orientación y gestión de recargas prepago, vigencias y consultas de líneas móviles por WhatsApp. Te informamos condiciones antes de cualquier pago.">
+  <meta name="theme-color" content="#0f1f3a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230f1f3a'/%3E%3Cpath d='M8 24c0-5.5 4.5-7 8-7s8-1.5 8-7' stroke='%233fbf94' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-page="inicio">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div id="site-header"></div>
+
+  <main id="contenido">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow reveal">Bogotá · Atención en todo Colombia por WhatsApp</span>
+          <h1 id="hero-title" class="reveal" style="--d:.08s">Asistencia y gestión de recargas móviles <span class="text-accent">con condiciones claras</span></h1>
+          <p class="lead reveal" style="--d:.16s">Te acompañamos con recargas prepago, revisión de vigencias y paquetes, y orientación sobre tu línea. Preparas tu solicitud en esta página, nos la envías por WhatsApp y te confirmamos disponibilidad, valor total y condiciones antes de que realices cualquier pago.</p>
+          <div class="hero-actions reveal" style="--d:.24s">
+            <a class="btn btn--primary" href="#solicitud">Solicitar gestión
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--outline" href="#como-funciona">Ver cómo funciona</a>
+          </div>
+          <p class="independence reveal" style="--d:.32s">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+            <span><strong>Servicio independiente.</strong> No somos un operador móvil ni el sitio oficial de ninguna marca de telefonía.</span>
+          </p>
+          <div class="trust-row reveal" style="--d:.4s">
+            <div class="trust-item"><strong>Atención humana</strong><span>Personas reales por WhatsApp</span></div>
+            <div class="trust-item"><strong>Valor informado</strong><span>Antes de cualquier pago</span></div>
+            <div class="trust-item"><strong>Lun a sáb</strong><span>8:00 a. m. – 7:00 p. m.</span></div>
+          </div>
+        </div>
+
+        <aside class="hero-card float reveal reveal--zoom" style="--d:.2s" aria-labelledby="hero-card-title">
+          <h2 id="hero-card-title">Nuestro compromiso contigo</h2>
+          <ul class="check-list">
+            <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Te informamos el valor total y la comisión, si la hay, antes de empezar.</span></li>
+            <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Confirmamos contigo el número de destino antes de realizar la gestión.</span></li>
+            <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Tú decides si continúas: enviar la solicitud no te obliga a nada.</span></li>
+            <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Nunca pedimos contraseñas, códigos de verificación ni datos de tarjetas.</span></li>
+          </ul>
+          <p class="card-foot">Ruta Móvil · NIT 1.001.618.394-1 · Usaquén, Bogotá</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= CARRUSEL ================= -->
+    <section class="section" style="padding-top:0;" aria-label="Presentación del servicio">
+      <div class="container">
+        <!--
+          CARRUSEL: ilustraciones originales de Ruta Móvil (slider-01.svg, slider-02.svg,
+          slider-03.svg), en la misma carpeta que este archivo. Tamaño 1600 × 700 px.
+          Para cambiarlas, reemplace el archivo conservando el nombre o edite el "src".
+        -->
+        <div class="carousel reveal" data-carousel data-interval="6000" role="region" aria-roledescription="carrusel" aria-label="Servicios de Ruta Móvil">
+          <div class="carousel-viewport">
+            <div class="carousel-track">
+              <article class="slide" aria-roledescription="diapositiva" aria-label="1 de 3">
+                <img src="slider-01.svg" alt="Ilustración de un celular con una conversación de acompañamiento y una ruta hasta la confirmación" width="1600" height="700" loading="eager">
+                <div class="slide-caption">
+                  <span class="eyebrow">Recargas prepago</span>
+                  <h3>Recargas con acompañamiento de principio a fin</h3>
+                  <p>Te confirmamos valor, número de destino y condiciones antes de cualquier pago.</p>
+                </div>
+              </article>
+              <article class="slide" aria-roledescription="diapositiva" aria-label="2 de 3">
+                <img src="slider-02.svg" alt="Ilustración de un calendario con fechas de vigencia marcadas y un reloj" width="1600" height="700" loading="lazy">
+                <div class="slide-caption">
+                  <span class="eyebrow">Vigencias y paquetes</span>
+                  <h3>Tus vigencias, revisadas con calma</h3>
+                  <p>Te ayudamos a identificar fechas de vencimiento y a comparar alternativas disponibles.</p>
+                </div>
+              </article>
+              <article class="slide" aria-roledescription="diapositiva" aria-label="3 de 3">
+                <img src="slider-03.svg" alt="Ilustración de un mapa con una ruta, un punto de destino y una brújula de orientación" width="1600" height="700" loading="lazy">
+                <div class="slide-caption">
+                  <span class="eyebrow">Orientación de líneas</span>
+                  <h3>Orientación clara sobre tu línea móvil</h3>
+                  <p>Te explicamos paso a paso cómo consultar el estado de tu línea por los canales del operador.</p>
+                </div>
+              </article>
+            </div>
+            <button class="carousel-btn carousel-btn--prev" type="button" aria-label="Diapositiva anterior">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="carousel-btn carousel-btn--next" type="button" aria-label="Diapositiva siguiente">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="carousel-dots" role="group" aria-label="Seleccionar diapositiva"></div>
+          <p class="carousel-live" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICIOS ================= -->
+    <section class="section section--tint" id="servicios" aria-labelledby="servicios-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Nuestros servicios</span>
+          <h2 id="servicios-title">Tres áreas de apoyo, un mismo método: <span class="text-accent">claridad antes de actuar</span></h2>
+          <p class="lead">Cada solicitud se atiende por una persona de nuestro equipo a través de WhatsApp. A continuación te explicamos en detalle qué hacemos en cada área, qué conviene revisar antes y después, y cuánto tiempo suele tomar.</p>
+        </div>
+
+        <nav class="service-nav reveal" aria-label="Áreas de servicio">
+          <a href="#recargas"><span class="num">01</span> Recargas prepago</a>
+          <a href="#vigencias"><span class="num">02</span> Vigencias y paquetes</a>
+          <a href="#orientacion"><span class="num">03</span> Orientación de líneas</a>
+        </nav>
+
+        <!-- Servicio 1 -->
+        <article class="service" id="recargas" aria-labelledby="recargas-title">
+          <div class="service-aside reveal reveal--left">
+            <div class="service-num" aria-hidden="true">01</div>
+            <h3 id="recargas-title">Asistencia y gestión de recargas prepago</h3>
+            <p class="muted">Para quienes prefieren que una persona les acompañe en la recarga de su línea o la de un familiar, con cada dato confirmado por escrito.</p>
+          </div>
+          <div class="service-body reveal" style="--d:.1s">
+            <h4>En qué consiste</h4>
+            <p>Gestionamos por ti la recarga de saldo de una línea prepago en Colombia. Muchas personas nos escriben porque no se sienten cómodas usando varias aplicaciones, porque quieren recargar la línea de un padre, una madre o un hijo que vive en otra ciudad, o simplemente porque prefieren que alguien revise los datos con ellas antes de pagar. Nuestra labor es coordinar la solicitud, informarte las condiciones y ejecutar la gestión solo cuando estés de acuerdo.</p>
+            <p>El valor de la recarga lo eliges tú dentro de los montos que acepte la línea de destino. Si la gestión tiene una comisión de servicio, te la mostramos separada del valor de la recarga para que sepas exactamente qué estás pagando.</p>
+
+            <h4>Cómo funciona la gestión, paso a paso</h4>
+            <ol class="mini-steps">
+              <li><strong>Preparas la solicitud</strong> en el formulario con tu nombre, tu WhatsApp y, si quieres, el valor aproximado que deseas recargar, y nos la envías por WhatsApp.</li>
+              <li><strong>Te respondemos por WhatsApp</strong> desde el número +57 301 045 1585 para confirmar el número de destino y el valor de la recarga.</li>
+              <li><strong>Te enviamos un resumen por escrito</strong> con el valor de la recarga, la comisión de servicio si aplica, el valor total y el tiempo estimado.</li>
+              <li><strong>Decides si continúas.</strong> Solo si estás de acuerdo te indicamos el medio de pago disponible.</li>
+              <li><strong>Realizamos la gestión</strong> una vez verificado el pago y te enviamos el soporte o la confirmación correspondiente.</li>
+              <li><strong>Verificas en tu línea</strong> que el saldo se haya reflejado y nos cuentas si tienes alguna novedad.</li>
+            </ol>
+
+            <h4>Qué verificar antes y después</h4>
+            <div class="verify-grid">
+              <div class="verify-card">
+                <h5>Antes de pagar</h5>
+                <ul>
+                  <li>Que el número de destino tenga los 10 dígitos correctos.</li>
+                  <li>Que la línea sea prepago y esté activa.</li>
+                  <li>Que el valor total del resumen coincida con lo que esperas.</li>
+                  <li>Que te escribamos desde el número oficial de Ruta Móvil.</li>
+                </ul>
+              </div>
+              <div class="verify-card">
+                <h5>Después de la gestión</h5>
+                <ul>
+                  <li>Revisa el saldo con los canales de consulta de tu operador.</li>
+                  <li>Conserva el soporte que te enviamos por WhatsApp.</li>
+                  <li>Si el saldo no aparece en el tiempo estimado, escríbenos.</li>
+                  <li>Recuerda que el uso del saldo depende de las reglas del operador.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="time-note">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <span><strong>Tiempos de referencia:</strong> dentro del horario de atención solemos responder la solicitud en el transcurso del día. Una vez realizada la gestión, el saldo normalmente se refleja en pocos minutos, aunque puede tardar más según la disponibilidad de la red del operador.</span>
+            </p>
+          </div>
+        </article>
+
+        <!-- Servicio 2 -->
+        <article class="service" id="vigencias" aria-labelledby="vigencias-title">
+          <div class="service-aside reveal reveal--left">
+            <div class="service-num" aria-hidden="true">02</div>
+            <h3 id="vigencias-title">Revisión y seguimiento de vigencias y paquetes</h3>
+            <p class="muted">Para entender cuándo vence lo que tienes, qué alternativas hay disponibles y tomar decisiones informadas.</p>
+          </div>
+          <div class="service-body reveal" style="--d:.1s">
+            <h4>En qué consiste</h4>
+            <p>Las líneas prepago suelen manejar saldos, paquetes de datos, minutos o mensajes con fechas de vigencia distintas. Es común que una persona no sepa cuándo vence su paquete o que pierda beneficios por no renovarlos a tiempo. En este servicio te ayudamos a interpretar la información de vigencia que te muestra tu operador, a organizar las fechas y a conocer las opciones de paquetes disponibles para tu tipo de línea.</p>
+            <p>No accedemos a tu cuenta ni a los sistemas del operador: trabajamos con la información que tú consultas y compartes con nosotros, como la fecha de vencimiento o el mensaje de texto que recibes. Así tú mantienes siempre el control de tu línea.</p>
+
+            <h4>Cómo funciona la gestión, paso a paso</h4>
+            <ol class="mini-steps">
+              <li><strong>Nos cuentas tu necesidad</strong>: por ejemplo, saber cuándo vence tu paquete o qué alternativas existen para tu consumo.</li>
+              <li><strong>Te guiamos para consultar la información</strong> en los canales oficiales de tu operador (código de consulta, aplicación o línea de atención).</li>
+              <li><strong>Revisamos contigo los datos</strong> que obtengas y te explicamos qué significa cada fecha o beneficio.</li>
+              <li><strong>Te presentamos alternativas</strong> según tu uso habitual, con el valor y la vigencia de cada una.</li>
+              <li><strong>Si decides adquirir un paquete</strong>, te confirmamos el valor total y las condiciones antes de cualquier pago.</li>
+              <li><strong>Hacemos seguimiento</strong>: si lo autorizas, te escribimos cerca de la fecha de vencimiento para recordártela.</li>
+            </ol>
+
+            <h4>Qué verificar antes y después</h4>
+            <div class="verify-grid">
+              <div class="verify-card">
+                <h5>Antes de elegir</h5>
+                <ul>
+                  <li>Tu consumo habitual de datos y minutos.</li>
+                  <li>La fecha exacta de vencimiento de tu paquete actual.</li>
+                  <li>Si el nuevo paquete reemplaza o se suma al anterior.</li>
+                  <li>El valor total y la vigencia en días de cada opción.</li>
+                </ul>
+              </div>
+              <div class="verify-card">
+                <h5>Después de activar</h5>
+                <ul>
+                  <li>Confirma en los canales del operador que el paquete quedó activo.</li>
+                  <li>Anota la nueva fecha de vencimiento.</li>
+                  <li>Revisa el mensaje de confirmación del operador.</li>
+                  <li>Escríbenos si algo no coincide con lo acordado.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="time-note">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <span><strong>Tiempos de referencia:</strong> la orientación se realiza durante la conversación por WhatsApp. La activación de paquetes depende del operador y, por lo general, se refleja en el mismo día.</span>
+            </p>
+          </div>
+        </article>
+
+        <!-- Servicio 3 -->
+        <article class="service" id="orientacion" aria-labelledby="orientacion-title">
+          <div class="service-aside reveal reveal--left">
+            <div class="service-num" aria-hidden="true">03</div>
+            <h3 id="orientacion-title">Orientación general sobre el estado y consulta de líneas</h3>
+            <p class="muted">Para resolver dudas sobre tu línea móvil y saber a qué canal acudir en cada caso.</p>
+          </div>
+          <div class="service-body reveal" style="--d:.1s">
+            <h4>En qué consiste</h4>
+            <p>A veces la duda no es una recarga, sino entender qué está pasando con la línea: si está activa, por qué no puede hacer llamadas, cómo consultar el saldo o a quién acudir para un trámite. En este servicio te orientamos de manera general y te explicamos, con palabras sencillas, los pasos que puedes seguir por los canales oficiales de tu operador.</p>
+            <p>Es importante aclarar que los trámites como reposición de SIM, cambios de titularidad, portabilidad o bloqueos por pérdida deben hacerse directamente con el operador. Nosotros te ayudamos a prepararte, a saber qué documentos o datos te pueden pedir y a qué canal dirigirte.</p>
+
+            <h4>Cómo funciona la orientación, paso a paso</h4>
+            <ol class="mini-steps">
+              <li><strong>Describes la situación</strong> en el formulario o en el chat: qué ocurre, desde cuándo y qué has intentado.</li>
+              <li><strong>Hacemos preguntas puntuales</strong> para entender el caso, sin pedirte contraseñas ni códigos.</li>
+              <li><strong>Te explicamos las opciones</strong> y los canales oficiales que corresponden a tu caso.</li>
+              <li><strong>Te acompañamos mientras haces la consulta</strong>, si lo prefieres, para interpretar la respuesta.</li>
+              <li><strong>Cerramos con un resumen</strong> de lo revisado y de los siguientes pasos sugeridos.</li>
+            </ol>
+
+            <h4>Qué verificar antes y después</h4>
+            <div class="verify-grid">
+              <div class="verify-card">
+                <h5>Antes de consultar</h5>
+                <ul>
+                  <li>Ten a mano el número de la línea y el nombre del titular.</li>
+                  <li>Revisa si el equipo tiene señal y la SIM bien insertada.</li>
+                  <li>Anota los mensajes de error que aparezcan.</li>
+                  <li>Nunca compartas códigos que te lleguen por SMS.</li>
+                </ul>
+              </div>
+              <div class="verify-card">
+                <h5>Después de la orientación</h5>
+                <ul>
+                  <li>Guarda el resumen que te enviamos por WhatsApp.</li>
+                  <li>Realiza los trámites solo en canales oficiales del operador.</li>
+                  <li>Conserva los números de radicado que te entreguen.</li>
+                  <li>Escríbenos si necesitas ayuda para el siguiente paso.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="time-note">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <span><strong>Tiempos de referencia:</strong> la orientación general suele resolverse en una misma conversación. Los trámites que dependen del operador siguen los plazos que este informe.</span>
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= CÓMO FUNCIONA + COSTOS ================= -->
+    <section class="section" id="como-funciona" aria-labelledby="como-title">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow">Cómo funciona y costos</span>
+          <h2 id="como-title">Primero conoces las condiciones. <span class="text-accent">Después decides.</span></h2>
+          <p class="lead">Así trabajamos todas las solicitudes, sin excepción.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal" style="--d:0s">
+            <div class="step-num" aria-hidden="true">1</div>
+            <h3>Envías tu solicitud</h3>
+            <p>Completas el formulario de esta página y, con el botón que aparece al final, nos envías la solicitud por WhatsApp. No tiene costo.</p>
+          </li>
+          <li class="step reveal" style="--d:.12s">
+            <div class="step-num" aria-hidden="true">2</div>
+            <h3>Confirmamos condiciones</h3>
+            <p>Por WhatsApp te confirmamos disponibilidad, tarifa o comisión aplicable (si la hay) y tiempo estimado de atención.</p>
+          </li>
+          <li class="step reveal" style="--d:.24s">
+            <div class="step-num" aria-hidden="true">3</div>
+            <h3>Pagas solo si estás de acuerdo</h3>
+            <p>Solo realizas el pago si estás de acuerdo con las condiciones informadas. Si no te convencen, la solicitud se cierra sin cobro.</p>
+          </li>
+        </ol>
+
+        <div class="costs" id="costos">
+          <div class="panel reveal reveal--left">
+            <h3>Transparencia de costos</h3>
+            <ul>
+              <li>Antes de cualquier pago recibes por escrito el <strong>valor total</strong> de la gestión.</li>
+              <li>Si existe una <strong>comisión de servicio</strong>, aparece separada del valor de la recarga o del paquete.</li>
+              <li>El valor confirmado se mantiene durante la conversación en que se informa; si algo cambia por causas ajenas a nosotros, te lo informamos de nuevo antes de continuar.</li>
+              <li>El medio de pago se comparte únicamente por WhatsApp, desde el número <a href="https://wa.me/573010451585" target="_blank" rel="noopener noreferrer">+57 301 045 1585</a>.</li>
+              <li>Enviar el formulario o hacer una consulta no genera ningún cobro.</li>
+            </ul>
+          </div>
+          <div class="panel panel--navy reveal reveal--right">
+            <h3>Quiénes somos y quiénes no</h3>
+            <p><strong>Servicio independiente. No somos un operador móvil ni el sitio oficial de ninguna marca de telefonía.</strong></p>
+            <p>Ruta Móvil es un comercio de Bogotá que presta asistencia y gestión personalizada. Los planes, paquetes, vigencias y condiciones de cada línea los define su respectivo operador.</p>
+            <p style="margin:0;">Ruta Móvil · NIT 1.001.618.394-1</p>
+          </div>
+        </div>
+
+        <div class="notice reveal" role="note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg>
+          <p>No solicitamos pagos, contraseñas ni datos de tarjetas dentro de esta página.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FORMULARIO ================= -->
+    <section class="section section--tint" id="solicitud" aria-labelledby="solicitud-title">
+      <div class="container form-layout">
+        <div class="reveal reveal--left">
+          <span class="eyebrow">Formulario de solicitud</span>
+          <h2 id="solicitud-title">Cuéntanos qué necesitas</h2>
+          <p class="lead">Completa tus datos y el formulario prepara un mensaje con tu solicitud. Cuando lo envíes por WhatsApp, una persona de nuestro equipo te responderá para confirmar disponibilidad, valor total y condiciones.</p>
+          <ul class="check-list" style="margin-top:1.6rem;">
+            <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Solo pedimos los datos necesarios para contactarte.</span></li>
+            <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Esta página no guarda ni envía tus datos: solo los recibimos si nos escribes por WhatsApp.</span></li>
+            <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Respondemos de lunes a sábado, de 8:00 a. m. a 7:00 p. m.</span></li>
+          </ul>
+          <p class="independence" style="margin-top:1.8rem;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3z"/></svg>
+            <span>Esta página no procesa pagos. Las condiciones y el medio de pago se informan solo por WhatsApp y solo si decides continuar.</span>
+          </p>
+        </div>
+
+        <div class="reveal reveal--right" style="--d:.1s">
+          <form class="form-card" id="form-solicitud" action="#solicitud" novalidate>
+            <div class="field">
+              <label for="nombre">Nombre completo</label>
+              <input type="text" id="nombre" name="nombre" autocomplete="name" maxlength="80" required aria-describedby="nombre-error">
+              <p class="field-error" id="nombre-error">Escribe tu nombre y apellido, solo con letras.</p>
+            </div>
+
+            <div class="field">
+              <label for="whatsapp">Número de WhatsApp</label>
+              <input type="tel" id="whatsapp" name="whatsapp" inputmode="tel" autocomplete="tel-national" placeholder="300 123 4567" maxlength="17" required aria-describedby="whatsapp-error">
+              <p class="field-error" id="whatsapp-error">Ingresa un celular colombiano de 10 dígitos que empiece por 3.</p>
+            </div>
+
+            <div class="field">
+              <label for="tipo">Tipo de solicitud</label>
+              <select id="tipo" name="tipo" required aria-describedby="tipo-error">
+                <option value="" selected disabled>Selecciona una opción</option>
+                <option value="recarga">Recarga prepago</option>
+                <option value="vigencias">Revisión de vigencias y paquetes</option>
+                <option value="orientacion">Orientación sobre consulta de línea</option>
+                <option value="otro">Otro servicio</option>
+              </select>
+              <p class="field-error" id="tipo-error">Selecciona el tipo de solicitud.</p>
+            </div>
+
+            <div class="field">
+              <label for="comentario">Valor aproximado o comentario <span class="optional">(opcional)</span></label>
+              <textarea id="comentario" name="comentario" maxlength="300" placeholder="Ej.: recarga de $20.000 o una breve descripción de lo que necesitas"></textarea>
+            </div>
+
+            <label class="consent" for="consentimiento">
+              <input type="checkbox" id="consentimiento" name="consentimiento" required aria-describedby="consent-error">
+              <span>Acepto la <a href="privacidad.html" target="_blank" rel="noopener">Política de privacidad</a> y el <a href="privacidad.html#tratamiento-datos" target="_blank" rel="noopener">Tratamiento de datos</a> para atender mi solicitud.</span>
+            </label>
+            <p class="field-error consent-error" id="consent-error">Debes aceptar para que podamos atender tu solicitud.</p>
+
+            <button type="submit" class="btn btn--primary btn--block">Revisar mi solicitud</button>
+            <p class="form-foot">No pedimos pagos, contraseñas, códigos de verificación ni datos de tarjetas en este formulario.</p>
+          </form>
+
+          <div class="confirm-card" id="confirmacion" tabindex="-1" role="status" aria-live="polite" hidden>
+            <div class="confirm-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></div>
+            <h3>Tu solicitud está lista para enviar</h3>
+            <p><strong>Revisa el resumen. Para que recibamos tu solicitud, pulsa «Enviar por WhatsApp» y envía el mensaje que se abrirá en tu chat.</strong></p>
+            <div class="summary"><dl id="resumen-lista"></dl></div>
+            <p>Esta página no guarda ni transmite tus datos: la solicitud solo nos llega cuando envías el mensaje. Te responderemos por WhatsApp dentro del horario de atención (lunes a sábado, 8:00 a. m. a 7:00 p. m.).</p>
+            <div class="confirm-actions">
+              <a class="btn btn--primary" id="btn-whatsapp" target="_blank" rel="noopener noreferrer">Enviar por WhatsApp</a>
+              <button type="button" class="btn btn--outline" id="btn-nueva">Corregir datos</button>
+            </div>
+            <p class="muted" style="margin:1.2rem 0 0;">Recuerda: solo realizas un pago si estás de acuerdo con las condiciones que te confirmemos por WhatsApp.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HORARIO + FAQ ================= -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Horario y dudas comunes</span>
+          <h2 id="faq-title">Preguntas frecuentes</h2>
+          <p class="lead">Reunimos las preguntas que más recibimos. Si la tuya no está aquí, escríbenos.</p>
+        </div>
+
+        <div class="faq-layout">
+          <aside class="hours reveal reveal--left" aria-labelledby="horario-title">
+            <h3 id="horario-title">Horario de atención</h3>
+            <span class="status-pill" data-hours-status>Lunes a sábado</span>
+            <table>
+              <tbody>
+                <tr><td>Lunes a viernes</td><td>8:00 a. m. – 7:00 p. m.</td></tr>
+                <tr><td>Sábados</td><td>8:00 a. m. – 7:00 p. m.</td></tr>
+                <tr><td>Domingos y festivos</td><td>Sin atención</td></tr>
+              </tbody>
+            </table>
+            <p>Hora Colombia (GMT-5). Las solicitudes recibidas fuera de horario se atienden en la siguiente jornada hábil, en orden de llegada.</p>
+            <p style="margin:0;">WhatsApp: <a href="https://wa.me/573010451585" target="_blank" rel="noopener noreferrer">+57 301 045 1585</a><br>Correo: <a data-biz="email" href="mailto:contacto.rutamovilbogota@gmail.com">contacto.rutamovilbogota@gmail.com</a></p>
+          </aside>
+
+          <div class="reveal" style="--d:.1s">
+            <div class="faq-group">
+              <h3>Sobre el servicio</h3>
+              <div class="accordion">
+                <div class="acc-item">
+                  <button class="acc-btn" type="button" aria-expanded="true" aria-controls="faq-1" id="faq-b1">¿Son un operador móvil?<span class="acc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+                  <div class="acc-panel" id="faq-1" role="region" aria-labelledby="faq-b1"><div><p>No. Ruta Móvil es un servicio independiente de asistencia y gestión. No somos un operador móvil ni el sitio oficial de ninguna marca de telefonía, y no tenemos acceso a los sistemas internos de los operadores. Te acompañamos y gestionamos tu solicitud de forma personalizada.</p></div></div>
+                </div>
+                <div class="acc-item">
+                  <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-b2">¿Qué tipo de solicitudes atienden?<span class="acc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+                  <div class="acc-panel" id="faq-2" role="region" aria-labelledby="faq-b2"><div><p>Gestión de recargas prepago, revisión y seguimiento de vigencias y paquetes, y orientación general sobre el estado y la consulta de líneas móviles. Si tu necesidad es distinta, selecciona «Otro servicio» y te diremos si podemos ayudarte.</p></div></div>
+                </div>
+                <div class="acc-item">
+                  <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-b3">¿Cuánto tardan en responder?<span class="acc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+                  <div class="acc-panel" id="faq-3" role="region" aria-labelledby="faq-b3"><div><p>Dentro del horario de atención solemos responder en el transcurso del día, según el volumen de solicitudes. Las que llegan fuera de horario se atienden en la siguiente jornada hábil, en orden de llegada.</p></div></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-group">
+              <h3>Pagos y costos</h3>
+              <div class="accordion">
+                <div class="acc-item">
+                  <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-b4">¿Cómo se realiza el pago?<span class="acc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+                  <div class="acc-panel" id="faq-4" role="region" aria-labelledby="faq-b4"><div><p>Este sitio no procesa pagos. Cuando aceptas las condiciones que te enviamos por WhatsApp, te indicamos el medio de pago disponible. Nunca te pediremos contraseñas, claves, códigos de verificación ni datos completos de tarjetas.</p></div></div>
+                </div>
+                <div class="acc-item">
+                  <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq-5" id="faq-b5">¿Tiene algún costo o comisión?<span class="acc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+                  <div class="acc-panel" id="faq-5" role="region" aria-labelledby="faq-b5"><div><p>Enviar la solicitud y recibir la información es gratuito. Algunas gestiones incluyen una comisión de servicio; si aplica, te la informamos por WhatsApp junto con el valor total antes de cualquier pago. Si no estás de acuerdo, no se genera ningún cobro.</p></div></div>
+                </div>
+                <div class="acc-item">
+                  <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq-6" id="faq-b6">¿Cómo sé que estoy hablando con Ruta Móvil?<span class="acc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+                  <div class="acc-panel" id="faq-6" role="region" aria-labelledby="faq-b6"><div><p>Nuestro único número de WhatsApp es +57 301 045 1585. Si recibes mensajes de otro número que diga representarnos, no realices pagos y escríbenos para confirmarlo.</p></div></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-group">
+              <h3>Errores, cancelaciones y soporte</h3>
+              <div class="accordion">
+                <div class="acc-item">
+                  <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq-7" id="faq-b7">¿Qué pasa si me equivoco de número?<span class="acc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+                  <div class="acc-panel" id="faq-7" role="region" aria-labelledby="faq-b7"><div><p>Antes de realizar cualquier gestión te pedimos confirmar el número de destino. Si detectas el error antes de que la gestión se realice, la corregimos o cancelamos sin costo. Si la recarga ya fue aplicada a un número suministrado y confirmado por ti, normalmente no puede revertirse. Consulta los detalles en la <a href="reembolsos.html">Política de reembolsos</a>.</p></div></div>
+                </div>
+                <div class="acc-item">
+                  <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq-8" id="faq-b8">¿Qué hago si el saldo o el paquete no se refleja?<span class="acc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+                  <div class="acc-panel" id="faq-8" role="region" aria-labelledby="faq-b8"><div><p>Primero consulta tu saldo por los canales del operador y espera el tiempo estimado que te informamos. Si aún no aparece, escríbenos por WhatsApp con el soporte que te enviamos y revisamos el caso contigo.</p></div></div>
+                </div>
+                <div class="acc-item">
+                  <button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq-9" id="faq-b9">¿Cómo solicito una cancelación o soporte?<span class="acc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button>
+                  <div class="acc-panel" id="faq-9" role="region" aria-labelledby="faq-b9"><div><p>Escríbenos por WhatsApp al +57 301 045 1585 o al correo <a data-biz="email" href="mailto:contacto.rutamovilbogota@gmail.com">contacto.rutamovilbogota@gmail.com</a> con tu nombre y número de contacto. Las condiciones de cancelación están en la <a href="reembolsos.html">Política de reembolsos</a>.</p></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="cta-band reveal reveal--zoom">
+          <div>
+            <h2>¿Listo para enviar tu solicitud?</h2>
+            <p>Te confirmamos condiciones por WhatsApp antes de cualquier pago.</p>
+          </div>
+          <a class="btn btn--light" href="#solicitud">Solicitar gestión</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <noscript>
+    <div class="noscript-footer">
+      <p><strong>Ruta Móvil</strong> · NIT 1.001.618.394-1 · Representante legal: Juliana Ardila Florez · Cra. 8 #127-76, Usaquén, Bogotá, Cundinamarca, Colombia · Tel./WhatsApp: +57 301 045 1585 · contacto.rutamovilbogota@gmail.com</p>
+      <p><a href="privacidad.html">Política de privacidad y Tratamiento de datos</a> · <a href="terminos.html">Términos y condiciones</a> · <a href="reembolsos.html">Política de reembolsos</a> · <a href="nosotros.html">Nosotros</a> · <a href="contacto.html">Contacto</a></p>
+      <p>Servicio independiente. No somos un operador móvil ni el sitio oficial de ninguna marca de telefonía. No procesamos pagos en este sitio.</p>
+    </div>
+  </noscript>
+  <script src="app.js"></script>
+</body>
+</html>

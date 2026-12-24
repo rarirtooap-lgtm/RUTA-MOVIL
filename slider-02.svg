@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" role="img" aria-labelledby="t2">
+  <title id="t2">Ilustración de un calendario con fechas marcadas y un reloj</title>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1629"/>
+      <stop offset=".5" stop-color="#0d3b33"/>
+      <stop offset="1" stop-color="#04573f"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#b6ead6" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#b6ead6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f1f4f8"/>
+    </linearGradient>
+    <pattern id="grid2" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0H0V56" fill="none" stroke="#ffffff" stroke-opacity=".05"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="700" fill="url(#bg2)"/>
+  <rect width="1600" height="700" fill="url(#grid2)"/>
+  <circle cx="1060" cy="350" r="430" fill="url(#glow2)"/>
+
+  <!-- Ondas suaves -->
+  <path d="M0 600 C 300 540, 520 660, 820 600 S 1300 520, 1600 590 V700 H0z" fill="#ffffff" opacity=".04"/>
+  <path d="M0 640 C 340 600, 600 690, 900 640 S 1350 590, 1600 640 V700 H0z" fill="#ffffff" opacity=".05"/>
+
+  <!-- Calendario -->
+  <g transform="translate(830 120)">
+    <rect x="10" y="18" width="420" height="440" rx="34" fill="#000" opacity=".25"/>
+    <rect width="420" height="440" rx="34" fill="url(#card2)"/>
+    <path d="M0 34a34 34 0 0 1 34-34h352a34 34 0 0 1 34 34v66H0z" fill="#0f1f3a"/>
+    <rect x="96" y="-22" width="18" height="56" rx="9" fill="#94a1b4"/>
+    <rect x="306" y="-22" width="18" height="56" rx="9" fill="#94a1b4"/>
+    <rect x="40" y="40" width="150" height="14" rx="7" fill="#ffffff" opacity=".9"/>
+    <rect x="40" y="64" width="90" height="10" rx="5" fill="#3fbf94"/>
+    <circle cx="350" cy="56" r="18" fill="none" stroke="#3fbf94" stroke-width="3"/>
+    <path d="M343 56l5 5 10-10" stroke="#3fbf94" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Encabezado de días -->
+    <g fill="#94a1b4">
+      <rect x="40" y="124" width="30" height="8" rx="4"/>
+      <rect x="92" y="124" width="30" height="8" rx="4"/>
+      <rect x="144" y="124" width="30" height="8" rx="4"/>
+      <rect x="196" y="124" width="30" height="8" rx="4"/>
+      <rect x="248" y="124" width="30" height="8" rx="4"/>
+      <rect x="300" y="124" width="30" height="8" rx="4"/>
+      <rect x="352" y="124" width="30" height="8" rx="4"/>
+    </g>
+
+    <!-- Cuadrícula de fechas -->
+    <g fill="#e3e8ef">
+      <rect x="36" y="150" width="40" height="40" rx="10"/><rect x="88" y="150" width="40" height="40" rx="10"/><rect x="140" y="150" width="40" height="40" rx="10"/><rect x="192" y="150" width="40" height="40" rx="10"/><rect x="244" y="150" width="40" height="40" rx="10"/><rect x="296" y="150" width="40" height="40" rx="10"/><rect x="348" y="150" width="40" height="40" rx="10"/>
+      <rect x="36" y="204" width="40" height="40" rx="10"/><rect x="88" y="204" width="40" height="40" rx="10"/><rect x="192" y="204" width="40" height="40" rx="10"/><rect x="244" y="204" width="40" height="40" rx="10"/><rect x="296" y="204" width="40" height="40" rx="10"/><rect x="348" y="204" width="40" height="40" rx="10"/>
+      <rect x="36" y="258" width="40" height="40" rx="10"/><rect x="88" y="258" width="40" height="40" rx="10"/><rect x="140" y="258" width="40" height="40" rx="10"/><rect x="192" y="258" width="40" height="40" rx="10"/><rect x="244" y="258" width="40" height="40" rx="10"/><rect x="348" y="258" width="40" height="40" rx="10"/>
+      <rect x="36" y="312" width="40" height="40" rx="10"/><rect x="88" y="312" width="40" height="40" rx="10"/><rect x="140" y="312" width="40" height="40" rx="10"/><rect x="192" y="312" width="40" height="40" rx="10"/><rect x="244" y="312" width="40" height="40" rx="10"/><rect x="296" y="312" width="40" height="40" rx="10"/><rect x="348" y="312" width="40" height="40" rx="10"/>
+      <rect x="36" y="366" width="40" height="40" rx="10"/><rect x="88" y="366" width="40" height="40" rx="10"/><rect x="140" y="366" width="40" height="40" rx="10"/>
+    </g>
+    <!-- Fecha de inicio y de vencimiento -->
+    <rect x="140" y="204" width="40" height="40" rx="10" fill="#dcf5ea" stroke="#05694c" stroke-width="2.5"/>
+    <circle cx="160" cy="224" r="6" fill="#05694c"/>
+    <rect x="296" y="258" width="40" height="40" rx="10" fill="#05694c"/>
+    <path d="M306 278l7 7 13-14" stroke="#ffffff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Tramo de vigencia -->
+    <path d="M180 224 H 210 Q 222 224 222 236 V 266 Q 222 278 234 278 H 296" fill="none" stroke="#3fbf94" stroke-width="3" stroke-dasharray="3 7" stroke-linecap="round"/>
+  </g>
+
+  <!-- Reloj -->
+  <g transform="translate(1330 470)">
+    <circle r="112" fill="#000" opacity=".2" transform="translate(6 10)"/>
+    <circle r="112" fill="#ffffff"/>
+    <circle r="96" fill="none" stroke="#e3e8ef" stroke-width="2"/>
+    <path d="M0 -96 A96 96 0 0 1 83 48" fill="none" stroke="#05694c" stroke-width="12" stroke-linecap="round"/>
+    <g stroke="#0f1f3a" stroke-width="4" stroke-linecap="round">
+      <line x1="0" y1="-78" x2="0" y2="-68"/>
+      <line x1="78" y1="0" x2="68" y2="0"/>
+      <line x1="0" y1="78" x2="0" y2="68"/>
+      <line x1="-78" y1="0" x2="-68" y2="0"/>
+    </g>
+    <line x1="0" y1="0" x2="0" y2="-52" stroke="#0f1f3a" stroke-width="7" stroke-linecap="round"/>
+    <line x1="0" y1="0" x2="40" y2="22" stroke="#05694c" stroke-width="6" stroke-linecap="round"/>
+    <circle r="9" fill="#0f1f3a"/>
+  </g>
+
+  <!-- Notificación de recordatorio (sin texto) -->
+  <g transform="translate(700 470)">
+    <rect width="230" height="78" rx="22" fill="#ffffff" opacity=".96"/>
+    <circle cx="40" cy="39" r="20" fill="#dcf5ea"/>
+    <path d="M40 27v14l8 5" stroke="#05694c" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <rect x="74" y="26" width="122" height="9" rx="4.5" fill="#0f1f3a" opacity=".75"/>
+    <rect x="74" y="44" width="84" height="8" rx="4" fill="#94a1b4"/>
+  </g>
+
+  <g fill="#ffffff">
+    <circle cx="760" cy="140" r="3" opacity=".5"/>
+    <circle cx="1450" cy="160" r="3" opacity=".6"/>
+    <circle cx="1540" cy="300" r="2" opacity=".5"/>
+    <circle cx="1120" cy="640" r="2.5" opacity=".4"/>
+  </g>
+</svg>
